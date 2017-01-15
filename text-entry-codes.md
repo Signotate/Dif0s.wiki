@@ -1,6 +1,63 @@
 # Hand Codes
 
-Hand codes consist of four parts
+A hand configuration can be represented by the following text codes.
+Each hand code consists of 4 parts
 
 
+1.  Dominant / non-dominant indicator
+    * D     dominant hand
+    * ND     non-dominant hand
+2. Starting or ending configuration indicator
+    * s     starting shape
+    * e    ending shape
+
+    Ex. ‘Ds’ dominant hand starting shape (beginning of sign)
+2. Two-letter orientation code
+    The first letter describes the palm, and the second describes the fingers. Note: finger orientations always describe the direction the fingertips point when fingers are fully extended.
+    * u     up
+    * d     down
+    * f     forward (away from signer)
+    * b     body (toward signer)
+    * i     in (toward opposite side)
+    * o     out (toward same side)
+    
+    Ex. ‘uf’ describes a hand with the palm facing up and the fingers facing forward. ‘Ds uf’ describes a starting orientation for the dominant hand with the palm up and the fingers forward.
+3. Finger configurations
+    
+     Fingers are indicated by the following digits
+    * 0     thumb
+    * 1     index
+    * 2    middle
+    * 3     ring
+    * 4     pinky
+    
+    Each finger or group of fingers can be configured by the following
+    * -     folded onto palm (default)
+    * +     extended and straight
+    * x     parallel to palm (0 only)
+    * s     spread (does not touch adjacent fingers)
+    * b     bent (bent at secondary joints, away from palm)
+    * r     round (bent at primary and secondary joints)
+    * t     taper (bent at primary joint, attached to palm)
+    * c     contact (tip of finger contacts tip of thumb)
+    * X     cross (fingers overlap)
+
+    Ex. ‘0- 1234+s’ describes a ‘four’ shape, in which the thumb (0) is folded against the palm (-) and all other fingers (1234) are extended (+) and spread apart (s).
+
+Note: There are four hand configurations for each sign, ‘Ds’, ‘NDs’, ‘De’, and ‘NDe’.  In Dif0s, each of these has a separate text box, and so the prefix code should not be entered.
+
+#### Full Hand Code Example
 ![Dsfu_01tc_234+](/uploads/c8bbe56c0988da61c44e903d320f89ff/Dsfu_01tc_234+.svg) 
+
+#### More examples
+<span>
+<table>
+<tr>
+<td>
+![hand_Dsfu_01tc_234+.svg](/uploads/f573036da880a193a4b3d6da260c3979/hand_Dsfu_01tc_234+.svg.png)
+</td>
+<td>
+
+</tr>
+</table>
+</span>
