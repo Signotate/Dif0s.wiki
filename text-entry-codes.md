@@ -50,14 +50,6 @@ Note: There are four hand configurations for each sign, ‘Ds’, ‘NDs’, ‘
 ![Dsfu_01tc_234+](/uploads/c8bbe56c0988da61c44e903d320f89ff/Dsfu_01tc_234+.svg) 
 
 #### More examples
-<span>
-<table>
-<tr>
-<td>
-![hand_Dsfu_01tc_234+.svg](/uploads/f573036da880a193a4b3d6da260c3979/hand_Dsfu_01tc_234+.svg.png)
-</td>
-<td>
-
-</tr>
-</table>
-</span>
+| Dsfu 01tc 234+ | Debd 1234r |
+| :---: | :---: |
+| ![hand_Dsfu_01tc_234+.svg](/uploads/2c43fd05d4d4071202e6c37a6caacd7d/hand_Dsfu_01tc_234+.svg.png) | ![hand_Debd_1234r.svg](/uploads/2a6a4d59a85868d8994a85bc9c40bd9e/hand_Debd_1234r.svg.png) |
