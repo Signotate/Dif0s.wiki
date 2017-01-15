@@ -25,7 +25,6 @@ Each hand code consists of 4 parts
 3. Finger configurations
 
     Fingers are indicated by the following digits
-
     * **0**     thumb
     * **1**     index
     * **2**    middle
@@ -33,7 +32,6 @@ Each hand code consists of 4 parts
     * **4**     pinky
 
     Each finger or group of fingers can be configured by the following
-
     * **-**     folded onto palm (default)
     * **+**    extended and straight
     * **x**     parallel to palm (0 only)
@@ -100,7 +98,6 @@ The location text box in Dif0s is indicated by **L**.
 1. General Locations
 
     These descriptors give a broad location, such as the whole head or face. More specific locations can be defined in the following ‘specifications’ section.
-
     * **h**     head
     * **neck**
     * **f**     face
@@ -130,7 +127,6 @@ The location text box in Dif0s is indicated by **L**.
     1. Proximity
 
         These codes proceed a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
-
         * **C**     contact
         * **N**     near
         * **F**    far
@@ -138,7 +134,6 @@ The location text box in Dif0s is indicated by **L**.
     2. Horizontal
 
         Horizontal grid points are described from the center out. For non-center positions, the side is defined by a proceeding dominant or non-dominant marker.
-
         * **D**    dominant side
         * **ND**    non-dominant side
         * **center** (over head, top head, neck, brow, lip, mouth, shoulder, zero)
@@ -149,7 +144,6 @@ The location text box in Dif0s is indicated by **L**.
         * **cap** (shoulder)
 
     3. Vertical
-
         * **over** (head)
         * **top** (head)
         * **high** (head, zero)    
@@ -162,12 +156,12 @@ The location text box in Dif0s is indicated by **L**.
 
 * **NM** non-manuals
 * **F** face (can add whole faces here, e.g. 'Fgrowl'; defaults for each feature pop up as you enter capital letter codes)
-
-
+<br>
+<br>
 * **fhw** forehead wrinkle
 * **nw** nose wrinkle (changes mouth position)
-
-
+<br>
+<br>
 * **B** brow(s)
 * **d** dominant (sides optional, default apply to both)
 * **nd** non-dominant
@@ -177,8 +171,8 @@ The location text box in Dif0s is indicated by **L**.
 * **r** raised
 * **rc** raise/center (worry)
 * **rc+** raise/center+ (worry+)
-
-
+<br>
+<br>
 * **E** eye(s) (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
@@ -186,8 +180,8 @@ The location text box in Dif0s is indicated by **L**.
 * **sq** squint
 * **cl** closed
 * **wide**
-
-
+<br>
+<br>
 * **G** gaze
 * **f** forward (default)
 * **r** right
@@ -195,15 +189,15 @@ The location text box in Dif0s is indicated by **L**.
 * **d** down (also changes the shape of the eye)
 * **u** up
 * **cross** (can combine directions)
-
-
+ <br>
+<br>
 * **CHK** cheek (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
 * **out** puff out
 * **in** suck in
-
-
+<br>
+<br>
 * **M** mouth (position changes if 'nw' added)
 * **neut** neutral (default)
 * **rnd** rounded
