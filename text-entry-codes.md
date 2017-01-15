@@ -56,6 +56,28 @@ Note: There are four hand configurations for each sign, **Ds**, **NDs**, **De**,
 
 The <a href="https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/">SiLOtrh</a> (&copy; 2017 <a href="https://bleegiimuus.wordpress.com/">Brenda Clark</a>) hand diagrams above are licensed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>
 
+### Preprogrammed finger configurations
+
+(based on ASL alphabet)
+
+* **A** 0x
+* **B** 1234+
+* **C** 01234r
+* **D** 1+ 0234rc
+* **E** 01234b
+* **F** 01tc 234+s
+* **G** 01t
+* **H** 012t
+* **I** 4+
+* **K** 0+c 12+s
+* **L** 01+
+* **O** 01234rc
+* **S** 01234-
+* **U** 12+
+* **V** 12+s
+* **W** 123+s
+* **X** 1b
+* **Y** 04+
 
 # Movement Codes
 Movement of the hands and other body parts are indicated by the following codes.
@@ -229,6 +251,8 @@ The location text box in Dif0s is indicated by **L**.
 * **KN** knee (up, down, rep, alt)
 * **F** foot (up, left, right)
 
+<br>
+<br>
 
 Copyright &copy; 2017, Brenda Clark and Greg Clark
 
