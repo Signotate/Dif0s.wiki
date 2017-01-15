@@ -47,9 +47,9 @@ Each hand code consists of 4 parts
 Note: There are four hand configurations for each sign, ‘Ds’, ‘NDs’, ‘De’, and ‘NDe’.  In Dif0s, each of these has a separate text box, and so the prefix code should not be entered.
 
 #### Full Hand Code Example
-![Dsfu_01tc_234+](/uploads/c8bbe56c0988da61c44e903d320f89ff/Dsfu_01tc_234+.svg) 
+![Dsfu_01tc_234+.svg](/uploads/00bba6250d9f27936f8f7d577112041c/Dsfu_01tc_234+.svg.png)
 
 #### More examples
-| Dsfu 01tc 234+ | Debd 1234r |
-| :---: | :---: |
-| ![hand_Dsfu_01tc_234+.svg](/uploads/2c43fd05d4d4071202e6c37a6caacd7d/hand_Dsfu_01tc_234+.svg.png) | ![hand_Debd_1234r.svg](/uploads/2a6a4d59a85868d8994a85bc9c40bd9e/hand_Debd_1234r.svg.png) |
+| Dsfu 01tc 234+ | Debd 1234r | Dsiu 1b | NDeif 0s |
+| :---: | :---: | :---: |  :---: |
+| ![hand_Dsfu_01tc_234+.svg](/uploads/2c43fd05d4d4071202e6c37a6caacd7d/hand_Dsfu_01tc_234+.svg.png) | ![hand_Debd_1234r.svg](/uploads/2a6a4d59a85868d8994a85bc9c40bd9e/hand_Debd_1234r.svg.png) | ![hand_Dsiu_1b.svg](/uploads/60da1877856390c93af5ff6957e4a1d2/hand_Dsiu_1b.svg.png) | ![hand_NDeif_0s.svg](/uploads/bb80f09c958706701dcd6a2d37812526/hand_NDeif_0s.svg.png) |
