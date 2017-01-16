@@ -1,1 +1,1 @@
-# Sign Language Markup Tool Kit
+[Documentation](Documentation)
