@@ -4,52 +4,54 @@ A hand configuration can be represented by the following text codes.
 Each hand code consists of 4 parts
 
 
-1.  Dominant / non-dominant indicator
-    * **D**     dominant hand
-    * **ND**     non-dominant hand
-2. Starting or ending configuration indicator
-    * **s**     starting shape
-    * **e**    ending shape
+## 1. Dominant / non-dominant indicator
+* **D**     dominant hand
+* **ND**     non-dominant hand
 
-    Ex. **Ds** dominant hand starting shape (beginning of sign)
-2. Two-letter orientation code
-    The first letter describes the palm, and the second describes the fingers. Note: finger orientations always describe the direction the fingertips point when fingers are fully extended.
-    * **u**     up
-    * **d**     down
-    * **f**     forward (away from signer)
-    * **b**     body (toward signer)
-    * **i**     in (toward opposite side)
-    * **o**     out (toward same side)
+## 2. Starting or ending configuration indicator
+* **s**     starting shape
+* **e**    ending shape
 
-    Ex. **uf** describes a hand with the palm facing up and the fingers facing forward. **Ds uf** describes a starting orientation for the dominant hand with the palm up and the fingers forward.
-3. Finger configurations
+Ex. **Ds** dominant hand starting shape (beginning of sign)
+## 3. Two-letter orientation code
+The first letter describes the palm, and the second describes the fingers. Note: finger orientations always describe the direction the fingertips point when fingers are fully extended.
+* **u**     up
+* **d**     down
+* **f**     forward (away from signer)
+* **b**     body (toward signer)
+* **i**     in (toward opposite side)
+* **o**     out (toward same side)
 
-    Fingers are indicated by the following digits
-    * **0**     thumb
-    * **1**     index
-    * **2**    middle
-    * **3**     ring
-    * **4**     pinky
+Ex. **uf** describes a hand with the palm facing up and the fingers facing forward. **Ds uf** describes a starting orientation for the dominant hand with the palm up and the fingers forward.
 
-    Each finger or group of fingers can be configured by the following
-    * **-**     folded onto palm (default)
-    * **+**    extended and straight
-    * **x**     parallel to palm (0 only)
-    * **s**     spread (does not touch adjacent fingers)
-    * **b**     bent (bent at secondary joints, away from palm)
-    * **r**     round (bent at primary and secondary joints)
-    * **t**     taper (bent at primary joint, attached to palm)
-    * **c**     contact (tip of finger contacts tip of thumb)
-    * **X**     cross (fingers overlap)
+## 4. Finger configurations
 
-    Ex. **0- 1234+s** describes a ‘four’ shape, in which the thumb (**0**) is folded against the palm (**-**) and all other fingers (**1234**) are extended (**+**) and spread apart (**s**).
+Fingers are indicated by the following digits
+* **0**     thumb
+* **1**     index
+* **2**    middle
+* **3**     ring
+* **4**     pinky
+
+Each finger or group of fingers can be configured by the following
+* **-**     folded onto palm (default)
+* **+**    extended and straight
+* **x**     parallel to palm (0 only)
+* **s**     spread (does not touch adjacent fingers)
+* **b**     bent (bent at secondary joints, away from palm)
+* **r**     round (bent at primary and secondary joints)
+* **t**     taper (bent at primary joint, attached to palm)
+* **c**     contact (tip of finger contacts tip of thumb)
+* **X**     cross (fingers overlap)
+
+Ex. **0- 1234+s** describes a ‘four’ shape, in which the thumb (**0**) is folded against the palm (**-**) and all other fingers (**1234**) are extended (**+**) and spread apart (**s**).
 
 Note: There are four hand configurations for each sign, **Ds**, **NDs**, **De**, and **NDe**.  In Dif0s, each of these has a separate text box, and so the prefix code should not be entered.
 
-#### Full Hand Code Example
+### Full Hand Code Example
 ![Dsfu_01tc_234+.svg](/uploads/00bba6250d9f27936f8f7d577112041c/Dsfu_01tc_234+.svg.png)
 
-#### More examples
+### More examples
 | Dsfu 01tc 234+ | Debd 1234r | Dsiu 1b | NDeif 0s |
 | :---: | :---: | :---: |  :---: |
 | ![hand_Dsfu_01tc_234+.svg](/uploads/2c43fd05d4d4071202e6c37a6caacd7d/hand_Dsfu_01tc_234+.svg.png) | ![hand_Debd_1234r.svg](/uploads/2a6a4d59a85868d8994a85bc9c40bd9e/hand_Debd_1234r.svg.png) | ![hand_Dsiu_1b.svg](/uploads/60da1877856390c93af5ff6957e4a1d2/hand_Dsiu_1b.svg.png) | ![hand_NDeif_0s.svg](/uploads/bb80f09c958706701dcd6a2d37812526/hand_NDeif_0s.svg.png) |
@@ -82,97 +84,101 @@ The <a href="https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthog
 # Movement Codes
 Movement of the hands and other body parts are indicated by the following codes.
 
-1. The location of movement is defined by one of the following indicators. (These are also Dif0s prefix codes that accompany text boxes and should not be entered by the user).
-    * MD     movement of dominant hand
-    * MND     movement of non-dominant hand
-    * ML     movement of the location
-2. Directions
+## Location
+
+The location of movement is defined by one of the following indicators. (These are also Dif0s prefix codes that accompany text boxes and should not be entered by the user).
+* MD     movement of dominant hand
+* MND     movement of non-dominant hand
+* ML     movement of the location
+
+## Directions
 These codes create an arrow, and can be combined to create diagonals or alternating movement.
-    * **r**     right
-    * **l**     left
-    * **u**     up
-    * **d**     down
-    * **i**     in (toward opp side)
-    * **o**     out (toward same side)
-    * **f**     forward (away from signer)
-    * **b**     body (toward signer)
-    * **sl**     slash (/)
-    * **bs**     backslash (\)
-    * **short**    shorter movement
-3. Other movement codes
-    * **rep**     repeat
-    * **c**     contact
-    * **t**     tap
-    * **alt**     alternate
-    * **spiral**
-    * **circle**
-    * **arc**
-    * **shake**
-    * **w**     wiggle
-    * **wf**     wiggle fingers
-    * **rotate**
+* **r**     right
+* **l**     left
+* **u**     up
+* **d**     down
+* **i**     in (toward opp side)
+* **o**     out (toward same side)
+* **f**     forward (away from signer)
+* **b**     body (toward signer)
+* **sl**     slash (/)
+* **bs**     backslash (\)
+* **short**    shorter movement
+
+## Other movement codes
+* **rep**     repeat
+* **c**     contact
+* **t**     tap
+* **alt**     alternate
+* **spiral**
+* **circle**
+* **arc**
+* **shake**
+* **w**     wiggle
+* **wf**     wiggle fingers
+* **rotate**
 
 # Location Codes
 Codes for locations are as follows.
 
 The location text box in Dif0s is indicated by **L**.
 
-1. General Locations
+## General Locations
 
-    These descriptors give a broad location, such as the whole head or face. More specific locations can be defined in the following ‘specifications’ section.
-    * **h**     head
-    * **neck**
-    * **f**     face
-    * **fh**     forehead
-    * **temp**     temple
-    * **ear**
-    * **brow**
-    * **eye**
-    * **chk**     cheek
-    * **n**     nose
-    * **m**     mouth
-    * **lip**
-    * **chin**
-    * **j**     jaw
-    * **zero**     zero space (in front of torso)
-    * **sh**     shoulder
-    * **high**
-    * **low**
-    * **d**     dominant side
-    * **nd**     nondominant side
-    * **cross**     opposite side
+These descriptors give a broad location, such as the whole head or face. More specific locations can be defined in the following ‘specifications’ section.
+* **h**     head
+* **neck**
+* **f**     face
+* **fh**     forehead
+* **temp**     temple
+* **ear**
+* **brow**
+* **eye**
+* **chk**     cheek
+* **n**     nose
+* **m**     mouth
+* **lip**
+* **chin**
+* **j**     jaw
+* **zero**     zero space (in front of torso)
+* **sh**     shoulder
+* **high**
+* **low**
+* **d**     dominant side
+* **nd**     nondominant side
+* **cross**     opposite side
 
-2. Specifications
+## Specifications
 
-    These codes combine with the locations in part 1. Head and torso locations are described on a grid (see X).
+These codes combine with the locations in part 1. Head and torso locations are described on a grid (see X).
 
-    1. Proximity
+### Proximity
 
-        These codes proceed a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
-        * **C**     contact
-        * **N**     near
-        * **F**    far
+These codes proceed a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
+* **C**     contact
+* **N**     near
+* **F**    far
 
-    2. Horizontal
+### Horizontal
 
-        Horizontal grid points are described from the center out. For non-center positions, the side is defined by a proceeding dominant or non-dominant marker.
-        * **D**    dominant side
-        * **ND**    non-dominant side
-        * **center** (over head, top head, neck, brow, lip, mouth, shoulder, zero)
-        * **near** (zero, hip)
-        * **far** (under head, zero, hip)
-        * **tip** (nose)
-        * **corner** (eye)
-        * **cap** (shoulder)
+Horizontal grid points are described from the center out. For non-center positions, the side is defined by a proceeding dominant or non-dominant marker.
+* **D**    dominant side
+* **ND**    non-dominant side
+* **center** (over head, top head, neck, brow, lip, mouth, shoulder, zero)
+* **near** (zero, hip)
+* **far** (under head, zero, hip)
+* **tip** (nose)
+* **corner** (eye)
+* **cap** (shoulder)
 
-    3. Vertical
-        * **over** (head)
-        * **top** (head)
-        * **high** (head, zero)    
-        * **mid** (head, nose, zero)
-        * **low** (head, zero)
-        * **under** (head, eye)
-        * **lobe** (ear)
+### Vertical
+* **over** (head)
+* **top** (head)
+* **high** (head, zero)    
+* **mid** (head, nose, zero)
+* **low** (head, zero)
+* **under** (head, eye)
+* **lobe** (ear)
 
 # Non-manual Codes
 
@@ -236,7 +242,7 @@ The location text box in Dif0s is indicated by **L**.
 * **wince**
 
 
-#### Other NMs
+## Other NMs
 
 (combine with movement codes and D/ND, default is both sides for shoulder, D for everything else)
 
