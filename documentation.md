@@ -1,9 +1,9 @@
 # Summary
 
-The Sign Language Markup Tool Kit is a set of applications generate transcripts for signed languages based on the [SiLOrth](https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/) Orthographic System.  This tool kit provides a text based encoding system, and a [JSON](http://www.json.org/) model for [SiLOrth](https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/).
+The Sign Language Markup Tool Kit is a set of applications generate transcripts for signed languages based on the [SiLOrB](https://bleegiimuus.wordpress.com/home/silorb-sign-language-writing/) Writing System.  This tool kit provides a text based encoding system, and a [JSON](http://www.json.org/) model for [SiLOrB](https://bleegiimuus.wordpress.com/home/silorb-sign-language-writing/).
 
 ## Dif0s 0.1a1
-The current version of **Dif0s** is prototype of the tool kit's transcript generation tool.  Currently, **Dif0s** generates hand symbols defined by SiLOrth [here](https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/silorth-hand-symbology/), from a an easy to type text encoding defined [here](Text entry codes).  Eventually this application will generate entire transcripts as described by [SiLOrth](https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/).
+The current version of **Dif0s** is prototype of the tool kit's transcript generation tool.  Currently, **Dif0s** generates hand symbols defined by SiLOrB [here](https://bleegiimuus.wordpress.com/home/silorb-sign-language-writing/hand-symbols/), from a an easy to type text encoding defined [here](Text entry codes).  Eventually this application will generate entire transcripts as described by [SiLOrB](https://bleegiimuus.wordpress.com/home/silorb-sign-language-writing/).
 
 <br>
 <br>
