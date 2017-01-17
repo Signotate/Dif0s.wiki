@@ -184,13 +184,13 @@ The codes for non-manuals (features not on the hands) describe facial expression
 
 These descriptors begin with **NM** and use the following codes.
 
-* **F** face 
+## **F** face 
 This is the identifier that precedes descriptors for facial expressions. Whole pre-programmed faces, such as **growl**, can be added here, or specific positions of different features can be individually entered as follows. Capital letter codes for a feature precede specification of its form, e.g. **Msm** gives a smiling (**sm**) mouth (**M**). Note that **fhw** and **nw** stand alone as features of **F**.
 
 * **fhw** forehead wrinkle
 * **nw** nose wrinkle (changes mouth position)
 
-* **B** brow(s)
+**B** brow(s)
 * **d** dominant (sides optional, default apply to both)
 * **nd** non-dominant
 * **neut** neutral (default)
@@ -200,7 +200,7 @@ This is the identifier that precedes descriptors for facial expressions. Whole p
 * **rc** raised toward center
 * **rc+** raised toward center with wrinkle line
 
-* **E** eye(s) (sides optional, default apply to both)
+**E** eye(s) (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
 * **neut** neutral (default)
@@ -208,7 +208,7 @@ This is the identifier that precedes descriptors for facial expressions. Whole p
 * **cl** closed
 * **wide**
 
-* **G** gaze (moves the pupils; directions can be combined)
+**G** gaze (moves the pupils; directions can be combined)
 * **f** forward (default)
 * **r** right
 * **l** left
@@ -216,13 +216,13 @@ This is the identifier that precedes descriptors for facial expressions. Whole p
 * **u** up
 * **cross**
 
-* **CHK** cheek(s) (sides optional, default apply to both)
+**CHK** cheek(s) (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
 * **out** puff out
 * **in** suck in
 
-* **M** mouth
+**M** mouth
 * **neut** neutral (default)
 * **rnd** rounded
 * **sm** smile
@@ -237,11 +237,11 @@ This is the identifier that precedes descriptors for facial expressions. Whole p
 * **prs+** wide purse
 * **wince**
 
-## **O** other NMs
+## **O** other non-manuals
 
 This identifier precedes descriptions of other parts of the body. Capital letters again identify the body part, then combine with codes for the side of body and type of movement. Note that the default is the dominant side only for all parts except the shoulders, where the default is both sides.
 
-* **SH** shoulders
+**SH** shoulders
 * **u**	up
 * **d**	down
 * **rep**	repeat
@@ -249,7 +249,7 @@ This identifier precedes descriptions of other parts of the body. Capital letter
 * **d**	dominant
 * **nd**	non-dominant
 
-* **H** head
+**H** head
 * **u** up
 * **d**	down
 * **l**	left
@@ -260,7 +260,7 @@ This identifier precedes descriptions of other parts of the body. Capital letter
 * **tl** 	tilt left
 * **tr**	tilt right
 
-* **T** torso
+**T** torso
 * **l**	left
 * **r**	right
 * **u**	up
@@ -270,11 +270,11 @@ This identifier precedes descriptions of other parts of the body. Capital letter
 * **rep**	repeat
 * **alt**	alternate
 
-* **HIP** hip
+**HIP** hip
 * **l** left
 * **r** right
 
-* **ELB** elbow
+**ELB** elbow
 * **d**	dominant
 * **nd**	non-dominant
 * **u**	up
@@ -282,7 +282,7 @@ This identifier precedes descriptions of other parts of the body. Capital letter
 * **rep**	repeat
 * **alt**	alternate
 
-* **KN** knee
+**KN** knee
 * **d**	dominant
 * **nd**	non-dominant
 * **u**	up
@@ -290,7 +290,7 @@ This identifier precedes descriptions of other parts of the body. Capital letter
 * **rep**	repeat
 * **alt**	alternate
 
-* **F** foot
+**F** foot
 * **d**	dominant
 * **nd**	non-dominant
 * **u** 	up
