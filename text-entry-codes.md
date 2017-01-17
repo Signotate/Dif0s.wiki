@@ -3,7 +3,6 @@
 A hand configuration can be represented by the following text codes.
 Each hand code consists of 4 parts
 
-
 ## 1. Dominant / non-dominant indicator
 * **D**     dominant hand
 * **ND**     non-dominant hand
@@ -26,7 +25,7 @@ Ex. **uf** describes a hand with the palm facing up and the fingers facing forwa
 
 ## 4. Finger configurations
 
-Fingers are indicated by the following digits
+Fingers are indicated by the following digits.
 * **0**     thumb
 * **1**     index
 * **2**    middle
@@ -58,9 +57,9 @@ Note: There are four hand configurations for each sign, **Ds**, **NDs**, **De**,
 
 The <a href="https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/">SiLOtrh</a> (&copy; 2017 <a href="https://bleegiimuus.wordpress.com/">Brenda Clark</a>) hand diagrams above are licensed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>
 
-### Preprogrammed finger configurations
+### Pre-programmed finger configurations
 
-(based on ASL alphabet)
+The following capital letter codes are shortcuts for certain finger configurations, based on the ASL alphabet.
 
 * **A** 0x
 * **B** 1234+
@@ -82,14 +81,15 @@ The <a href="https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthog
 * **Y** 04+
 
 # Movement Codes
+
 Movement of the hands and other body parts are indicated by the following codes.
 
 ## Location
 
 The location of movement is defined by one of the following indicators. (These are also Dif0s prefix codes that accompany text boxes and should not be entered by the user).
-* MD     movement of dominant hand
-* MND     movement of non-dominant hand
-* ML     movement of the location
+* **MD**     movement of dominant hand
+* **MND**    movement of non-dominant hand
+* **ML**     movement of the location
 
 ## Directions
 These codes create an arrow, and can be combined to create diagonals or alternating movement.
@@ -121,11 +121,11 @@ These codes create an arrow, and can be combined to create diagonals or alternat
 # Location Codes
 Codes for locations are as follows.
 
-The location text box in Dif0s is indicated by **L**.
+The code for the 'location' category is **L**. This is the label on the text box in Dif0s.
 
 ## General Locations
 
-These descriptors give a broad location, such as the whole head or face. More specific locations can be defined in the following ‘specifications’ section.
+These descriptors give a broad location, such as the whole head or face. More specific locations can be defined in the following **specifications** section.
 * **h**     head
 * **neck**
 * **f**     face
@@ -145,25 +145,23 @@ These descriptors give a broad location, such as the whole head or face. More sp
 * **high**
 * **low**
 * **d**     dominant side
-* **nd**     nondominant side
+* **nd**     non-dominant side
 * **cross**     opposite side
 
 ## Specifications
 
-These codes combine with the locations in part 1. Head and torso locations are described on a grid (see X).
+These codes combine with the locations in part 1. Head and torso (zero space) locations are described on a grid (see X). Some specifications can only be used in certain combinations (valid combinations given in parentheses).
 
 ### Proximity
-
-These codes proceed a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
+These codes precede a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
 * **C**     contact
 * **N**     near
 * **F**    far
 
 ### Horizontal
-
-Horizontal grid points are described from the center out. For non-center positions, the side is defined by a proceeding dominant or non-dominant marker.
-* **D**    dominant side
-* **ND**    non-dominant side
+Horizontal grid points are described from the center out. For non-center positions, the side is defined by a preceding dominant or non-dominant marker.
+* **d**    dominant side
+* **nd**    non-dominant side
 * **center** (over head, top head, neck, brow, lip, mouth, shoulder, zero)
 * **near** (zero, hip)
 * **far** (under head, zero, hip)
@@ -180,27 +178,28 @@ Horizontal grid points are described from the center out. For non-center positio
 * **under** (head, eye)
 * **lobe** (ear)
 
-# Non-manual Codes
+# Non-manuals
 
-* **NM** non-manuals
-* **F** face (can add whole faces here, e.g. 'Fgrowl'; defaults for each feature pop up as you enter capital letter codes)
-<br>
-<br>
+The codes for non-manuals (features not on the hands) describe facial expressions and movements of the rest of the body.
+
+These descriptors begin with **NM** and use the following codes.
+
+* **F** face 
+This is the identifier that precedes descriptors for facial expressions. Whole pre-programmed faces, such as **growl**, can be added here, or specific positions of different features can be individually entered as follows. Capital letter codes for a feature precede specification of its form, e.g. **Msm** gives a smiling (**sm**) mouth (**M**). Note that **fhw** and **nw** stand alone as features of **F**.
+
 * **fhw** forehead wrinkle
 * **nw** nose wrinkle (changes mouth position)
-<br>
-<br>
+
 * **B** brow(s)
 * **d** dominant (sides optional, default apply to both)
 * **nd** non-dominant
 * **neut** neutral (default)
-* **f** furrow
-* **f+** furrow+ (+ = add wrinkle line)
+* **f** furrowed
+* **f+** furrowed with wrinkle line
 * **r** raised
-* **rc** raise/center (worry)
-* **rc+** raise/center+ (worry+)
-<br>
-<br>
+* **rc** raised toward center
+* **rc+** raised toward center with wrinkle line
+
 * **E** eye(s) (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
@@ -208,55 +207,95 @@ Horizontal grid points are described from the center out. For non-center positio
 * **sq** squint
 * **cl** closed
 * **wide**
-<br>
-<br>
-* **G** gaze
+
+* **G** gaze (moves the pupils; directions can be combined)
 * **f** forward (default)
 * **r** right
 * **l** left
-* **d** down (also changes the shape of the eye)
+* **d** down
 * **u** up
-* **cross** (can combine directions)
- <br>
-<br>
-* **CHK** cheek (sides optional, default apply to both)
+* **cross**
+
+* **CHK** cheek(s) (sides optional, default apply to both)
 * **d** dominant
 * **nd** non-dominant
 * **out** puff out
 * **in** suck in
-<br>
-<br>
-* **M** mouth (position changes if 'nw' added)
+
+* **M** mouth
 * **neut** neutral (default)
 * **rnd** rounded
 * **sm** smile
 * **fr** frown
 * **gr** grimace/growl
-* **grin**
-* **smirk** (half grin)
-* **open** (combines with 'to')
-* **open+** (open wide)
-* **to** tongue out (combines with 'open')
-* **purse**
-* **purse+** (purse wide)
+* **grin** small smile
+* **smirk** half grin
+* **open**
+* **open+** open wide
+* **to** tongue out (can combine with 'open')
+* **prs** purse lips
+* **prs+** wide purse
 * **wince**
 
+## **O** other NMs
 
-## Other NMs
+This identifier precedes descriptions of other parts of the body. Capital letters again identify the body part, then combine with codes for the side of body and type of movement. Note that the default is the dominant side only for all parts except the shoulders, where the default is both sides.
 
-(combine with movement codes and D/ND, default is both sides for shoulder, D for everything else)
+* **SH** shoulders
+* **u**	up
+* **d**	down
+* **rep**	repeat
+* **alt**	alternate
+* **d**	dominant
+* **nd**	non-dominant
 
-* **SH** shoulder (up, down, rep, alt)
-* **H** head (up, down, left, right, rep)
-* **shake** (= left-right rep)
-* **nod** (= up-down rep)
-* **tilt** (left or right)
-* **T** torso (left, right, up, down, forward, body, rep, alt)
-* **HIP** (bottom of torso; left, right)
-* **ELB** elbow (up, down, rep, alt)
-* **KN** knee (up, down, rep, alt)
-* **F** foot (up, left, right)
+* **H** head
+* **u** up
+* **d**	down
+* **l**	left
+* **r**	right
+* **rep**	repeat
+* **shake** 	left-right rep
+* **nod** 	up-down rep
+* **tl** 	tilt left
+* **tr**	tilt right
 
+* **T** torso
+* **l**	left
+* **r**	right
+* **u**	up
+* **d**	down
+* **f**	forward
+* **b**	body/backward
+* **rep**	repeat
+* **alt**	alternate
+
+* **HIP** hip
+* **l** left
+* **r** right
+
+* **ELB** elbow
+* **d**	dominant
+* **nd**	non-dominant
+* **u**	up
+* **d**	down
+* **rep**	repeat
+* **alt**	alternate
+
+* **KN** knee
+* **d**	dominant
+* **nd**	non-dominant
+* **u**	up
+* **d**	down
+* **rep**	repeat
+* **alt**	alternate
+
+* **F** foot
+* **d**	dominant
+* **nd**	non-dominant
+* **u** 	up
+* **l** 	left
+* **r** 	right
 <br>
 <br>
 
