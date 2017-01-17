@@ -55,7 +55,7 @@ Note: There are four hand configurations for each sign, **Ds**, **NDs**, **De**,
 | :---: | :---: | :---: |  :---: |
 | ![hand_Dsfu_01tc_234+.svg](/uploads/2c43fd05d4d4071202e6c37a6caacd7d/hand_Dsfu_01tc_234+.svg.png) | ![hand_Debd_1234r.svg](/uploads/2a6a4d59a85868d8994a85bc9c40bd9e/hand_Debd_1234r.svg.png) | ![hand_Dsiu_1b.svg](/uploads/60da1877856390c93af5ff6957e4a1d2/hand_Dsiu_1b.svg.png) | ![hand_NDeif_0s.svg](/uploads/bb80f09c958706701dcd6a2d37812526/hand_NDeif_0s.svg.png) |
 
-The <a href="https://bleegiimuus.wordpress.com/home/silorth-sign-language-orthography/">SiLOtrh</a> (&copy; 2017 <a href="https://bleegiimuus.wordpress.com/">Brenda Clark</a>) hand diagrams above are licensed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>
+The <a href="https://bleegiimuus.wordpress.com/home/silorb-sign-language-writing/">SiLOrB</a> (&copy; 2017 <a href="https://bleegiimuus.wordpress.com/">Brenda Clark</a>) hand diagrams above are licensed under <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>
 
 ### Pre-programmed finger configurations
 
@@ -86,7 +86,7 @@ Movement of the hands and other body parts are indicated by the following codes.
 
 ## Location
 
-The location of movement is defined by one of the following indicators. (These are also Dif0s prefix codes that accompany text boxes and should not be entered by the user).
+The location of movement is defined by one of the following indicators. (These are also Dif0s prefix codes that accompany text boxes and should not be entered by the user.)
 * **MD**     movement of dominant hand
 * **MND**    movement of non-dominant hand
 * **ML**     movement of the location
@@ -97,12 +97,12 @@ These codes create an arrow, and can be combined to create diagonals or alternat
 * **l**     left
 * **u**     up
 * **d**     down
-* **i**     in (toward opp side)
+* **i**     in (toward opposite side)
 * **o**     out (toward same side)
 * **f**     forward (away from signer)
 * **b**     body (toward signer)
-* **sl**     slash (/)
-* **bs**     backslash (\)
+* **sl**     slash '/'
+* **bs**     backslash '\'
 * **short**    shorter movement
 
 ## Other movement codes
@@ -153,7 +153,7 @@ These descriptors give a broad location, such as the whole head or face. More sp
 These codes combine with the locations in part 1. Head and torso (zero space) locations are described on a grid (see X). Some specifications can only be used in certain combinations (valid combinations given in parentheses).
 
 ### Proximity
-These codes precede a location to indicate how close a sign comes to making contact. They are required in order to define a specific location.
+These codes precede a location to indicate how close a sign comes to making contact. They are required in order to define a specific location. Note that these codes correspond to the third dimension of space in front of the signer.
 * **C**     contact
 * **N**     near
 * **F**    far
@@ -178,6 +178,8 @@ Horizontal grid points are described from the center out. For non-center positio
 * **under** (head, eye)
 * **lobe** (ear)
 
+Ex. **C neck d** indicates contact on the dominant side of the neck. **F zero center mid** indicates that the sign is performed far in front of the middle of the torso.
+
 # Non-manuals
 
 The codes for non-manuals (features not on the hands) describe facial expressions and movements of the rest of the body.
@@ -188,7 +190,7 @@ These descriptors begin with **NM** and use the following codes.
 This is the identifier that precedes descriptors for facial expressions. Whole pre-programmed faces, such as **growl**, can be added here, or specific positions of different features can be individually entered as follows. Capital letter codes for a feature precede specification of its form, e.g. **Msm** gives a smiling (**sm**) mouth (**M**). Note that **fhw** and **nw** stand alone as features of **F**.
 
 * **fhw** forehead wrinkle
-* **nw** nose wrinkle (changes mouth position)
+* **nw** nose wrinkle
 
 **B** brow(s)
 * **d** dominant (sides optional, default apply to both)
