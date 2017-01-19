@@ -163,8 +163,8 @@ Horizontal grid points are described from the center out. For non-center positio
 * **d**    dominant side
 * **nd**    non-dominant side
 * **center** (over head, top head, neck, brow, lip, mouth, shoulder, zero)
-* **near** (zero, hip)
-* **far** (under head, zero, hip)
+* **in** (zero)
+* **out** (under head, zero)
 * **tip** (nose)
 * **corner** (eye)
 * **cap** (shoulder)
@@ -175,6 +175,8 @@ Horizontal grid points are described from the center out. For non-center positio
 * **high** (head, zero)    
 * **mid** (head, nose, zero)
 * **low** (head, zero)
+* **shoulder** (zero)
+* **hip** (zero)
 * **under** (head, eye)
 * **lobe** (ear)
 
@@ -192,8 +194,8 @@ This is the identifier that precedes descriptors for facial expressions. Whole p
 * **fhw** forehead wrinkle
 * **nw** nose wrinkle
 
-**B** brow(s)
-* **d** dominant (sides optional, default apply to both)
+**B** brow(s) (sides optional, default apply to both)
+* **d** dominant
 * **nd** non-dominant
 * **neut** neutral (default)
 * **f** furrowed
